@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Speaker Diarization & Transcription</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body class="d-flex align-items-center justify-content-center">
+    <div class="container custom-container">
+        <h1 class="text-center mb-5 text-primary">Live Conversation Diarization</h1>
+
+        <div class="card shadow-lg border-0">
+            <div class="card-header bg-primary text-white text-center p-3">
+                <h2 class="h5 mb-0">Record and Identify Speakers</h2>
+            </div>
+            <div class="card-body p-4">
+                
+                <div class="text-center mb-4">
+                    <p class="text-muted mb-3">Click Record, speak clearly, then Stop to analyze your trained speakers.</p>
+                    <div class="btn-group" role="group" aria-label="Recording controls">
+                        <button id="recordButton" class="btn btn-success btn-lg me-3">
+                            <i class="fas fa-microphone"></i> Start Recording
+                        </button>
+                        <button id="stopButton" class="btn btn-warning btn-lg" disabled>
+                            <i class="fas fa-stop"></i> Stop Analysis
+                        </button>
+                    </div>
+                </div>
+                
+                <div id="loading" class="text-center my-4 hidden">
+                    <div class="spinner-border text-primary" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </div>
+                    <p class="mt-2 text-primary">Processing audio and identifying speakers...</p>
+                </div>
+
+                <div id="error" class="alert alert-danger my-4 hidden" role="alert">
+                    <p class="mb-0"></p>
+                </div>
+
+                <div id="results" class="mt-4 pt-3 border-top hidden">
+                    <h3 class="h6 mb-3 text-secondary">Transcription:</h3>
+                    <div id="segments" class="results-box p-3">
+                        <p class="text-muted mb-0">Results will appear here.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>

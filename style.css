@@ -1,0 +1,79 @@
+/* Custom CSS for Centering and Design */
+
+/* Use flexbox properties to center content vertically and horizontally */
+html, body {
+    height: 100%;
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e9ecef; /* Light gray background */
+}
+
+/* Custom container to control max width and ensure centering */
+.custom-container {
+    max-width: 700px;
+    width: 100%;
+    padding: 20px;
+}
+
+/* Main card styling */
+.card {
+    border-radius: 12px; /* Rounded corners */
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); /* Subtle shadow */
+}
+
+.card-header {
+    background-color: #007bff !important; /* Blue header */
+}
+
+/* Results box for the segments */
+.results-box {
+    background-color: #f8f9fa;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+/* Individual segment styling */
+.segment {
+    padding: 5px 0;
+    border-bottom: 1px dotted #ced4da;
+    margin-bottom: 5px;
+    line-height: 1.4;
+    font-size: 0.95rem;
+}
+
+.segment:last-child {
+    border-bottom: none;
+}
+
+/* Utility class for hiding elements */
+.hidden {
+    display: none;
+}
+
+/* Speaker Specific Colors (Must match sanitized labels in script.js) */
+.speaker-unknown strong {
+    color: #6c757d; /* Gray for Unknown */
+    font-weight: normal;
+}
+.speaker-shwetha strong {
+    color: #0d6efd; /* Strong Blue */
+}
+.speaker-viju strong {
+    color: #198754; /* Dark Green */
+}
+.speaker-tanu strong {
+    color: #ffc107; /* Amber/Orange */
+}
+/* Add more speaker classes here (e.g., .speaker-john, .speaker-jane) */
+
+/* Loading and Error styles */
+#loading .spinner-border {
+    width: 3rem;
+    height: 3rem;
+}
+#error {
+    border-left: 5px solid #dc3545;
+}

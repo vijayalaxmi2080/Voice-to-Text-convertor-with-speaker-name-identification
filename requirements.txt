@@ -1,0 +1,9 @@
+flask
+numpy
+librosa
+pydub
+joblib
+scikit-learn
+torch
+speechbrain
+openai-whisper
